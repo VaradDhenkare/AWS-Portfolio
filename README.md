@@ -71,14 +71,6 @@ aws-s3-portfolio-website/
 
 ![S3 Bucket](screenshots/s3-bucket.png)
 
-## Live Website
-
-http://shohith-portfolio-2026.s3-website.ap-south-1.amazonaws.com
-
-## GitHub Repository
-
-https://github.com/shohith-git/aws-s3-portfolio-website
-
 ## Learning Outcomes
 
 Through this project, I gained hands-on experience with:
